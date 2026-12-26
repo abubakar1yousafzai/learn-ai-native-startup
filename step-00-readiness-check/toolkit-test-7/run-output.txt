@@ -1,0 +1,13 @@
+2026-01-05 SHELL PETROL STATION 45.00
+  model answer: Fuel  (input 66, output 2 tokens, @cf/meta/llama-4-scout-17b-16e-instruct)
+2026-01-31 PAYROLL JAN STAFF WAGES 1800.00
+  model answer: Salary  (input 68, output 2 tokens, @cf/meta/llama-4-scout-17b-16e-instruct)
+2026-01-01 SHOP UNIT 4 MONTHLY RENT 950.00
+  model answer: Rent  (input 69, output 2 tokens, @cf/meta/llama-4-scout-17b-16e-instruct)
+2026-01-12 CITY ELECTRIC CO BILL JAN 132.40
+  model answer: Utilities  (input 66, output 2 tokens, @cf/meta/llama-4-scout-17b-16e-instruct)
+2026-01-15 ACCOUNT MAINTENANCE FEE 12.00
+  model answer: Bank Fees  (input 67, output 3 tokens, @cf/meta/llama-4-scout-17b-16e-instruct)
+
+Total input tokens: 336
+Total output tokens: 11

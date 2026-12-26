@@ -1,0 +1,6 @@
+{
+  "name": "toolkit-test-7",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "ai": { "binding": "AI", "remote": true }
+}
